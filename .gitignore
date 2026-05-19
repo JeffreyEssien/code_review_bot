@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.local
+*.env
+
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+dist/
+build/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Data
+data/
+*.db
+*.sqlite
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Embedded sample repo (lives at github.com/JeffreyEssien/code-review-bot-demo)
+code-review-bot-demo/
